@@ -20,3 +20,9 @@ def extract_raw_exo_data():
     )
     return raw_table
 
+# running directly from extract.py without going through pipeline, returns raw data
+# Added plainly for debugging purposes, and because viewing the table-as-is is also interesting.
+# Does not return all rows in terminal.
+if __name__ == "__main__":
+    exoplanet_data = extract_raw_exo_data()
+    print(exoplanet_data)
